@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "255605723244",
+    "project_id": "football-scores-3e99df",
+    "storage_bucket": "football-scores-3e99df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255605723244:android:7be1542aec59c0a532c849",
+        "android_client_info": {
+          "package_name": "iq.edu.nahrain.football_scores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMEmcC0crAqEvTj9GgLuwt8Md7z2QqjNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
